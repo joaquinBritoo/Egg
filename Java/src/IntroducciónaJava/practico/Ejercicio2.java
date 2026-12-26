@@ -9,5 +9,6 @@ public class Ejercicio2 {
         System.out.println("ingrese su nombre ");
         String nombre =ingreso.next();
         System.out.println(nombre);
+        ingreso.close();
     }
 }

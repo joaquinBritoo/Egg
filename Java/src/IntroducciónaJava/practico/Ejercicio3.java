@@ -13,5 +13,6 @@ public class Ejercicio3 {
 
         System.out.println("frase en minuscula: "+ (frase.toLowerCase()));
         System.out.println("frase en MAYUSCULAS: "+ (frase.toUpperCase()));
+        ingreso.close();
     }
 }

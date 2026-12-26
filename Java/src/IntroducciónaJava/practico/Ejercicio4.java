@@ -13,5 +13,6 @@ public class Ejercicio4 {
         centigrados = ingreso.nextDouble();
         double Fahrenheit  = 32 + (9 * centigrados / 5);
         System.out.println("Fahrenheit " + Fahrenheit );
+        ingreso.close();
     }
 }

@@ -15,5 +15,6 @@ public class Ejercicio1 {
         numero2 = ingreso.nextInt();
         int suma = numero + numero2;
         System.out.println("suma: "+suma );
+        ingreso.close();
     }
 }
